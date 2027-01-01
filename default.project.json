@@ -1,0 +1,24 @@
+{
+  "name": "RobloxInventorySystem",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "InventorySystem": {
+        "$path": "src/ReplicatedStorage/InventorySystem"
+      }
+    },
+    "ServerScriptService": {
+      "InventorySystem": {
+        "$path": "src/ServerScriptService/InventorySystem"
+      },
+      "InventoryServer": {
+        "$path": "src/ServerScriptService/InventoryServer.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}
